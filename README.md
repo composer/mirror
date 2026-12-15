@@ -32,7 +32,7 @@ then running `./mirror.php --v2` regularly again should get you back on regular 
 
 ## Requirements
 
-- PHP 7.3+
+- PHP 8.4+
 - A web server configured:
   - to send Last-Modified headers, and respond correctly to `If-Modified-Since` requests with `304 Not Modified`
   - to allow HTTP/2 if possible as HTTP/1 performance will be much reduced
